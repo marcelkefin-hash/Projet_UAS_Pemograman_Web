@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TOYOTA BAKKARA — Profil</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    var tema = localStorage.getItem('tema');
+    if (!tema) tema = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = tema;
+  </script>
+</head>
+
+<body>
+
+  <a class="lewati" href="#konten">Lewati ke konten</a>
+
+  <header class="header">
+    
+    <a class="logo" href="index.html"><span>TB</span>Toyota Bakkara</a>
+
+    <nav class="menu" id="menu" aria-label="Menu utama">
+      <a href="index.html">Beranda</a>
+       <a href="katalog.html">Katalog</a>
+       <a href="detail.html?id=1">Detail</a>
+      <a href="interaktif.html">Fitur Interaktif</a>  
+      <a href="galeri.html">Galeri</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="kontak.html">Kontak dan Tim</a>
+    </nav>
+
+    <input class="pencarian" id="cari" type="search" placeholder="Cari layanan atau suku cadang…" aria-label="Cari layanan">
+
+    <button class="tombol-ikon" id="tombol-tema" aria-label="Ganti mode gelap/terang" title="Mode gelap/terang">
+      <svg class="ikon-bulan" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="ikon-matahari" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>
+    </button>
+
+    <a class="tombol-ikon" href="profil.html" aria-label="Profil">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4.5"/><path d="M3 21c0-5 4-8 9-8s9 3 9 8z"/></svg>
+    </a>
+
+    <button class="tombol-ikon tombol-menu" id="tombol-menu" aria-label="Menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="konten" tabindex="-1">
+    <div class="container kolom kolom-profil" >
+
+      <div class="kartu menu-samping" style="padding:12px">
+        <button class="aktif">Profil</button>
+        <a href="kontak.html">Bantuan</a>
+        <button id="tombol-keluar">Keluar</button>
+      </div>
+
+      <form class="kartu kolom kolom-avatar" id="form-profil">
+
+        <div class="profil-kiri">
+          <div class="avatar">
+            <svg width="70" height="70" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4.5"/><path d="M3 21c0-5 4-8 9-8s9 3 9 8z"/></svg>
+          </div>
+          <h2 id="nama-profil">Jelita Situmeang</h2>
+          <div class="pudar" id="email-profil" style="margin-bottom:16px">jelita@gmail.com</div>
+          <button type="button" class="tombol tombol-garis" id="tombol-edit">Edit Profil</button>
+          <button type="submit" class="tombol" id="tombol-simpan" hidden>Simpan</button>
+        </div>
+
+        <div>
+          <b style="font-size:18px;display:block;margin-bottom:14px">Informasi Akun</b>
+          <label class="isian">Nama <input name="nama" type="text" value="Jelita Situmeang" required></label>
+          <label class="isian">Email <input name="email" type="email" value="jelita@gmail.com" required></label>
+          <label class="isian">No. HP <input name="hp" type="tel" value="0812 3456 7890" required></label>
+          <label class="isian">Alamat <input name="alamat" type="text" value="Jl. Melati No. 12, Medan" required></label>
+        </div>
+      </form>
+    </div>
+  </main>
+
+    <footer class="footer">&copy; <a href="https://www.instagram.com/k.munthe9?dmpr=dm9hbzgyczBjZXcy">Kefin M.F Munthe </a>& <a href="https://www.instagram.com/jjee.pzn?fqnt=MjJ0MHdweG9hMnF0">Jelita Situmeang 2026. </a> IAKN TARUTUNG.</footer>
+
+  <div id="notifikasi" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

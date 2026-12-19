@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TOYOTA BAKKARA— Detail</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    var tema = localStorage.getItem('tema');
+    if (!tema) tema = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = tema;
+  </script>
+</head>
+
+<body>
+
+  <a class="lewati" href="#konten">Lewati ke konten</a>
+
+  <header class="header">
+    
+    <a class="logo" href="index.html"><span>TB</span>Toyota Bakkara</a>
+
+    <nav class="menu" id="menu" aria-label="Menu utama">
+      
+      <a href="index.html">Beranda</a>
+       <a href="katalog.html">Katalog</a>
+       <a href="detail.html?id=1" class="aktif" aria-current="page">Detail</a>
+      <a href="interaktif.html">Fitur Interaktif</a>  
+      <a href="galeri.html">Galeri</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="kontak.html">Kontak dan Tim</a>
+    </nav>
+
+    <input class="pencarian" id="cari" type="search" placeholder="Cari layanan atau suku cadang…" aria-label="Cari layanan">
+
+    <button class="tombol-ikon" id="tombol-tema" aria-label="Ganti mode gelap/terang" title="Mode gelap/terang">
+      <svg class="ikon-bulan" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="ikon-matahari" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>
+    </button>
+
+    <a class="tombol-ikon" href="profil.html" aria-label="Profil">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4.5"/><path d="M3 21c0-5 4-8 9-8s9 3 9 8z"/></svg>
+    </a>
+
+    <button class="tombol-ikon tombol-menu" id="tombol-menu" aria-label="Menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="konten" tabindex="-1">
+    <div id="halaman-detail">
+
+      <section class="container kolom kolom-detail detail-layanan" id="layanan-1" data-nama="Servis Ringan">
+
+        <div>
+          <div class="foto"><img class="foto-besar" src="img/03.jpg" alt="Pemeriksaan kompartemen mesin" width="750" height="1000"></div>
+          <div class="stok-foto">
+              <button class="aktif" data-foto="img/03.jpg" data-alt="Pemeriksaan kompartemen mesin" aria-label="Gambar 1"><img src="img/t/03.jpg" alt="Pemeriksaan kompartemen mesin" width="390" height="520" loading="lazy"></button>
+              <button class="" data-foto="img/04.jpg" data-alt="Pengecekan mesin mobil" aria-label="Gambar 2"><img src="img/t/04.jpg" alt="Pengecekan mesin mobil" width="390" height="520" loading="lazy"></button>
+              <button class="" data-foto="img/01.jpg" data-alt="Teknisi di depan unit servis" aria-label="Gambar 3"><img src="img/t/01.jpg" alt="Teknisi di depan unit servis" width="390" height="520" loading="lazy"></button>
+          </div>
+        </div>
+
+        <div>
+          <h1 class="detail-judul">Servis Ringan</h1>
+          <div class="harga detail-harga">Rp 150.000</div>
+          <div class="pudar" style="margin:8px 0 22px">★ 4,8 (1,2 rb ulasan)</div>
+          <b>Deskripsi</b>
+          <p class="detail-deskripsi">Servis ringan untuk menjaga performa mobil Anda.</p>
+          <b>Keunggulan:</b>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Pengerjaan cepat</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Teknisi profesional</div>
+        </div>
+
+        <div class="kolom-samping">
+          <div class="kartu kartu-estimasi">
+            <b>Perlu perbaikan?</b>
+            <p class="pudar">Hitung perkiraan biaya untuk Toyota Anda sebelum datang ke bengkel.</p>
+            <a class="tombol tombol-penuh" href="interaktif.html?layanan=1#estimasi">Hitung Estimasi Perbaikan</a>
+          </div>
+          <div class="kartu">
+            <b>Informasi Lainnya</b>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Garansi Servis</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Pelayanan Profesional</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Harga Transparan</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container kolom kolom-detail detail-layanan" id="layanan-2" data-nama="Servis Besar" hidden>
+
+        <div>
+          <div class="foto"><img class="foto-besar" src="img/08.jpg" alt="Tim teknisi mengerjakan mesin truk" width="750" height="1000"></div>
+          <div class="stok-foto">
+              <button class="aktif" data-foto="img/08.jpg" data-alt="Tim teknisi mengerjakan mesin truk" aria-label="Gambar 1"><img src="img/t/08.jpg" alt="Tim teknisi mengerjakan mesin truk" width="390" height="520" loading="lazy"></button>
+              <button class="" data-foto="img/07.jpg" data-alt="Overhaul mesin truk" aria-label="Gambar 2"><img src="img/t/07.jpg" alt="Overhaul mesin truk" width="390" height="520" loading="lazy"></button>
+              <button class="" data-foto="img/18.jpg" data-alt="Servis mesin truk" aria-label="Gambar 3"><img src="img/t/18.jpg" alt="Servis mesin truk" width="390" height="520" loading="lazy"></button>
+          </div>
+        </div>
+
+        <div>
+          <h1 class="detail-judul">Servis Besar</h1>
+          <div class="harga detail-harga">Rp 350.000</div>
+          <div class="pudar" style="margin:8px 0 22px">Belum ada ulasan</div>
+          <b>Deskripsi</b>
+          <p class="detail-deskripsi">Pemeriksaan dan perawatan menyeluruh (overhaul) untuk kondisi prima.</p>
+          <b>Keunggulan:</b>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Pengerjaan cepat</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Teknisi profesional</div>
+        </div>
+
+        <div class="kolom-samping">
+          <div class="kartu kartu-estimasi">
+            <b>Perlu perbaikan?</b>
+            <p class="pudar">Hitung perkiraan biaya untuk Toyota Anda sebelum datang ke bengkel.</p>
+            <a class="tombol tombol-penuh" href="interaktif.html?layanan=2#estimasi">Hitung Estimasi Perbaikan</a>
+          </div>
+          <div class="kartu">
+            <b>Informasi Lainnya</b>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Garansi Servis</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Pelayanan Profesional</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Harga Transparan</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container kolom kolom-detail detail-layanan" id="layanan-3" data-nama="Ganti Oli" hidden>
+
+        <div>
+          <div class="foto"><img class="foto-besar" src="img/15.jpg" alt="Servis roda dan kaki-kaki" width="750" height="1000"></div>
+          <div class="stok-foto">
+              <button class="aktif" data-foto="img/15.jpg" data-alt="Servis roda dan kaki-kaki" aria-label="Gambar 1"><img src="img/t/15.jpg" alt="Servis roda dan kaki-kaki" width="390" height="520" loading="lazy"></button>
+              <button class="" data-foto="img/16.jpg" data-alt="Pemeriksaan roda dan rem" aria-label="Gambar 2"><img src="img/t/16.jpg" alt="Pemeriksaan roda dan rem" width="390" height="520" loading="lazy"></button>
+              <button class="" data-foto="img/30.jpg" data-alt="Rak oli Castrol dan pelumas" aria-label="Gambar 3"><img src="img/t/30.jpg" alt="Rak oli Castrol dan pelumas" width="390" height="520" loading="lazy"></button>
+          </div>
+        </div>
+
+        <div>
+          <h1 class="detail-judul">Ganti Oli</h1>
+          <div class="harga detail-harga">Rp 100.000</div>
+          <div class="pudar" style="margin:8px 0 22px">Belum ada ulasan</div>
+          <b>Deskripsi</b>
+          <p class="detail-deskripsi">Penggantian oli mesin sesuai kebutuhan kendaraan.</p>
+          <b>Keunggulan:</b>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Pengerjaan cepat</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Teknisi profesional</div>
+        </div>
+
+        <div class="kolom-samping">
+          <div class="kartu kartu-estimasi">
+            <b>Perlu perbaikan?</b>
+            <p class="pudar">Hitung perkiraan biaya untuk Toyota Anda sebelum datang ke bengkel.</p>
+            <a class="tombol tombol-penuh" href="interaktif.html?layanan=3#estimasi">Hitung Estimasi Perbaikan</a>
+          </div>
+          <div class="kartu">
+            <b>Informasi Lainnya</b>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Garansi Servis</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Pelayanan Profesional</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Harga Transparan</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container kolom kolom-detail detail-layanan" id="layanan-4" data-nama="Ganti Ban" hidden>
+
+        <div>
+          <div class="foto"><img class="foto-besar" src="img/13.jpg" alt="Mesin pemasang ban" width="750" height="1000"></div>
+          <div class="stok-foto">
+              <button class="aktif" data-foto="img/13.jpg" data-alt="Mesin pemasang ban" aria-label="Gambar 1"><img src="img/t/13.jpg" alt="Mesin pemasang ban" width="390" height="520" loading="lazy"></button>
+              <button class="" data-foto="img/12.jpg" data-alt="Mesin balancing roda" aria-label="Gambar 2"><img src="img/t/12.jpg" alt="Mesin balancing roda" width="390" height="520" loading="lazy"></button>
+              <button class="" data-foto="img/10.jpg" data-alt="Unit nitrogen untuk ban" aria-label="Gambar 3"><img src="img/t/10.jpg" alt="Unit nitrogen untuk ban" width="390" height="520" loading="lazy"></button>
+          </div>
+        </div>
+
+        <div>
+          <h1 class="detail-judul">Ganti Ban</h1>
+          <div class="harga detail-harga">Rp 200.000</div>
+          <div class="pudar" style="margin:8px 0 22px">Belum ada ulasan</div>
+          <b>Deskripsi</b>
+          <p class="detail-deskripsi">Pemasangan ban dengan mesin khusus, balancing, dan isi nitrogen (N2).</p>
+          <b>Keunggulan:</b>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Pengerjaan cepat</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Teknisi profesional</div>
+        </div>
+
+        <div class="kolom-samping">
+          <div class="kartu kartu-estimasi">
+            <b>Perlu perbaikan?</b>
+            <p class="pudar">Hitung perkiraan biaya untuk Toyota Anda sebelum datang ke bengkel.</p>
+            <a class="tombol tombol-penuh" href="interaktif.html?layanan=4#estimasi">Hitung Estimasi Perbaikan</a>
+          </div>
+          <div class="kartu">
+            <b>Informasi Lainnya</b>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Garansi Servis</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Pelayanan Profesional</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Harga Transparan</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container kolom kolom-detail detail-layanan" id="layanan-5" data-nama="Filter Udara" hidden>
+
+        <div>
+          <div class="foto"><img class="foto-besar" src="img/35.jpg" alt="Suku cadang dan sabuk" width="750" height="1000"></div>
+          <div class="stok-foto">
+              <button class="aktif" data-foto="img/35.jpg" data-alt="Suku cadang dan sabuk" aria-label="Gambar 1"><img src="img/t/35.jpg" alt="Suku cadang dan sabuk" width="390" height="520" loading="lazy"></button>
+              <button class="" data-foto="img/34.jpg" data-alt="Rak suku cadang" aria-label="Gambar 2"><img src="img/t/34.jpg" alt="Rak suku cadang" width="520" height="390" loading="lazy"></button>
+              <button class="" data-foto="img/31.jpg" data-alt="Rak oli mesin" aria-label="Gambar 3"><img src="img/t/31.jpg" alt="Rak oli mesin" width="390" height="520" loading="lazy"></button>
+          </div>
+        </div>
+
+        <div>
+          <h1 class="detail-judul">Filter Udara</h1>
+          <div class="harga detail-harga">Rp 85.000</div>
+          <div class="pudar" style="margin:8px 0 22px">Belum ada ulasan</div>
+          <b>Deskripsi</b>
+          <p class="detail-deskripsi">Filter udara pengganti untuk sirkulasi mesin yang bersih.</p>
+          <b>Keunggulan:</b>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Pengerjaan cepat</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Teknisi profesional</div>
+        </div>
+
+        <div class="kolom-samping">
+          <div class="kartu kartu-estimasi">
+            <b>Perlu perbaikan?</b>
+            <p class="pudar">Hitung perkiraan biaya untuk Toyota Anda sebelum datang ke bengkel.</p>
+            <a class="tombol tombol-penuh" href="interaktif.html?layanan=5#estimasi">Hitung Estimasi Perbaikan</a>
+          </div>
+          <div class="kartu">
+            <b>Informasi Lainnya</b>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Garansi Servis</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Pelayanan Profesional</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Harga Transparan</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container kolom kolom-detail detail-layanan" id="layanan-6" data-nama="Kampas Rem" hidden>
+
+        <div>
+          <div class="foto"><img class="foto-besar" src="img/34.jpg" alt="Rak suku cadang" width="1000" height="750"></div>
+          <div class="stok-foto">
+              <button class="aktif" data-foto="img/34.jpg" data-alt="Rak suku cadang" aria-label="Gambar 1"><img src="img/t/34.jpg" alt="Rak suku cadang" width="520" height="390" loading="lazy"></button>
+              <button class="" data-foto="img/35.jpg" data-alt="Suku cadang dan sabuk" aria-label="Gambar 2"><img src="img/t/35.jpg" alt="Suku cadang dan sabuk" width="390" height="520" loading="lazy"></button>
+              <button class="" data-foto="img/33.jpg" data-alt="Beragam oli mesin" aria-label="Gambar 3"><img src="img/t/33.jpg" alt="Beragam oli mesin" width="390" height="520" loading="lazy"></button>
+          </div>
+        </div>
+
+        <div>
+          <h1 class="detail-judul">Kampas Rem</h1>
+          <div class="harga detail-harga">Rp 275.000</div>
+          <div class="pudar" style="margin:8px 0 22px">Belum ada ulasan</div>
+          <b>Deskripsi</b>
+          <p class="detail-deskripsi">Kampas rem pengganti untuk pengereman yang aman.</p>
+          <b>Keunggulan:</b>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Pengerjaan cepat</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Teknisi profesional</div>
+        </div>
+
+        <div class="kolom-samping">
+          <div class="kartu kartu-estimasi">
+            <b>Perlu perbaikan?</b>
+            <p class="pudar">Hitung perkiraan biaya untuk Toyota Anda sebelum datang ke bengkel.</p>
+            <a class="tombol tombol-penuh" href="interaktif.html?layanan=6#estimasi">Hitung Estimasi Perbaikan</a>
+          </div>
+          <div class="kartu">
+            <b>Informasi Lainnya</b>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Garansi Servis</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Pelayanan Profesional</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Harga Transparan</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container kolom kolom-detail detail-layanan" id="layanan-7" data-nama="Oli Castrol Magnatec" hidden>
+
+        <div>
+          <div class="foto"><img class="foto-besar" src="img/30.jpg" alt="Rak oli Castrol dan pelumas" width="750" height="1000"></div>
+          <div class="stok-foto">
+              <button class="aktif" data-foto="img/30.jpg" data-alt="Rak oli Castrol dan pelumas" aria-label="Gambar 1"><img src="img/t/30.jpg" alt="Rak oli Castrol dan pelumas" width="390" height="520" loading="lazy"></button>
+              <button class="" data-foto="img/31.jpg" data-alt="Rak oli mesin" aria-label="Gambar 2"><img src="img/t/31.jpg" alt="Rak oli mesin" width="390" height="520" loading="lazy"></button>
+              <button class="" data-foto="img/32.jpg" data-alt="Oli dan cairan perawatan" aria-label="Gambar 3"><img src="img/t/32.jpg" alt="Oli dan cairan perawatan" width="390" height="520" loading="lazy"></button>
+          </div>
+        </div>
+
+        <div>
+          <h1 class="detail-judul">Oli Castrol Magnatec</h1>
+          <div class="harga detail-harga">Rp 380.000</div>
+          <div class="pudar" style="margin:8px 0 22px">Belum ada ulasan</div>
+          <b>Deskripsi</b>
+          <p class="detail-deskripsi">Oli mesin Castrol Magnatec untuk menjaga mesin tetap prima.</p>
+          <b>Keunggulan:</b>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Pengerjaan cepat</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Teknisi profesional</div>
+        </div>
+
+        <div class="kolom-samping">
+          <div class="kartu kartu-estimasi">
+            <b>Perlu perbaikan?</b>
+            <p class="pudar">Hitung perkiraan biaya untuk Toyota Anda sebelum datang ke bengkel.</p>
+            <a class="tombol tombol-penuh" href="interaktif.html?layanan=7#estimasi">Hitung Estimasi Perbaikan</a>
+          </div>
+          <div class="kartu">
+            <b>Informasi Lainnya</b>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Garansi Servis</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Pelayanan Profesional</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Harga Transparan</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container kolom kolom-detail detail-layanan" id="layanan-8" data-nama="Oli Mesin Pilihan" hidden>
+
+        <div>
+          <div class="foto"><img class="foto-besar" src="img/32.jpg" alt="Oli dan cairan perawatan" width="750" height="1000"></div>
+          <div class="stok-foto">
+              <button class="aktif" data-foto="img/32.jpg" data-alt="Oli dan cairan perawatan" aria-label="Gambar 1"><img src="img/t/32.jpg" alt="Oli dan cairan perawatan" width="390" height="520" loading="lazy"></button>
+              <button class="" data-foto="img/33.jpg" data-alt="Beragam oli mesin" aria-label="Gambar 2"><img src="img/t/33.jpg" alt="Beragam oli mesin" width="390" height="520" loading="lazy"></button>
+              <button class="" data-foto="img/31.jpg" data-alt="Rak oli mesin" aria-label="Gambar 3"><img src="img/t/31.jpg" alt="Rak oli mesin" width="390" height="520" loading="lazy"></button>
+          </div>
+        </div>
+
+        <div>
+          <h1 class="detail-judul">Oli Mesin Pilihan</h1>
+          <div class="harga detail-harga">Rp 250.000</div>
+          <div class="pudar" style="margin:8px 0 22px">Belum ada ulasan</div>
+          <b>Deskripsi</b>
+          <p class="detail-deskripsi">Beragam pilihan oli mesin dan cairan perawatan kendaraan.</p>
+          <b>Keunggulan:</b>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Pengerjaan cepat</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Teknisi profesional</div>
+        </div>
+
+        <div class="kolom-samping">
+          <div class="kartu kartu-estimasi">
+            <b>Perlu perbaikan?</b>
+            <p class="pudar">Hitung perkiraan biaya untuk Toyota Anda sebelum datang ke bengkel.</p>
+            <a class="tombol tombol-penuh" href="interaktif.html?layanan=8#estimasi">Hitung Estimasi Perbaikan</a>
+          </div>
+          <div class="kartu">
+            <b>Informasi Lainnya</b>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Garansi Servis</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Pelayanan Profesional</div>
+            <div class="centang"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="3" aria-hidden="true"><path d="M4 12l6 6L20 6"/></svg>Harga Transparan</div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+    <footer class="footer">&copy; <a href="https://www.instagram.com/k.munthe9?dmpr=dm9hbzgyczBjZXcy">Kefin M.F Munthe </a>& <a href="https://www.instagram.com/jjee.pzn?fqnt=MjJ0MHdweG9hMnF0">Jelita Situmeang 2026. </a> IAKN TARUTUNG.</footer>
+
+  <div id="notifikasi" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

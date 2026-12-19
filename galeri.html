@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TOYOTA BAKKARA— Galeri</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    var tema = localStorage.getItem('tema');
+    if (!tema) tema = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = tema;
+  </script>
+</head>
+
+<body>
+
+  <a class="lewati" href="#konten">Lewati ke konten</a>
+
+  <header class="header">
+    
+    <a class="logo" href="index.html"><span>TB</span>Toyota Bakkara</a>
+
+    <nav class="menu" id="menu" aria-label="Menu utama">
+      <a href="index.html">Beranda</a>
+       <a href="katalog.html">Katalog</a>
+       <a href="detail.html?id=1">Detail</a>
+      <a href="interaktif.html">Fitur Interaktif</a>  
+      <a href="galeri.html" class="aktif" aria-current="page">Galeri</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="kontak.html">Kontak dan Tim</a>
+    </nav>
+
+    <input class="pencarian" id="cari" type="search" placeholder="Cari layanan atau suku cadang…" aria-label="Cari layanan">
+
+    <button class="tombol-ikon" id="tombol-tema" aria-label="Ganti mode gelap/terang" title="Mode gelap/terang">
+      <svg class="ikon-bulan" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="ikon-matahari" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>
+    </button>
+
+    <a class="tombol-ikon" href="profil.html" aria-label="Profil">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4.5"/><path d="M3 21c0-5 4-8 9-8s9 3 9 8z"/></svg>
+    </a>
+
+    <button class="tombol-ikon tombol-menu" id="tombol-menu" aria-label="Menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="konten" tabindex="-1">
+    <div class="container" id="halaman-galeri">
+      <div class="judul-halaman">
+        <h1>Galeri</h1>
+        <p>Dokumentasi layanan, fasilitas, dan peralatan bengkel kami.</p>
+      </div>
+
+      <div class="filter-galeri">
+        <button class="chip aktif" data-kategori="Semua">Semua</button>
+        <button class="chip" data-kategori="Servis">Servis</button>
+        <button class="chip" data-kategori="Fasilitas">Fasilitas</button>
+        <button class="chip" data-kategori="Peralatan">Peralatan</button>
+        <button class="chip" data-kategori="Suku Cadang &amp; Oli">Suku Cadang &amp; Oli</button>
+      </div>
+      <p class="pudar" id="jumlah-foto" style="margin:8px 0 20px">38 foto</p>
+
+      <div class="galeri">
+        
+        <button data-kategori="Servis" data-besar="img/01.jpg" data-judul="Teknisi di depan unit servis" aria-label="Perbesar: Teknisi di depan unit servis">
+          <img src="img/t/01.jpg" alt="Teknisi di depan unit servis" width="390" height="520" loading="lazy">
+          <em>Teknisi di depan unit servis</em>
+        </button>
+        
+        <button data-kategori="Servis" data-besar="img/02.jpg" data-judul="Teknisi di area servis mesin" aria-label="Perbesar: Teknisi di area servis mesin">
+          <img src="img/t/02.jpg" alt="Teknisi di area servis mesin" width="390" height="520" loading="lazy">
+          <em>Teknisi di area servis mesin</em>
+        </button>
+        
+        <button data-kategori="Servis" data-besar="img/03.jpg" data-judul="Pemeriksaan kompartemen mesin" aria-label="Perbesar: Pemeriksaan kompartemen mesin">
+          <img src="img/t/03.jpg" alt="Pemeriksaan kompartemen mesin" width="390" height="520" loading="lazy">
+          <em>Pemeriksaan kompartemen mesin</em>
+        </button>
+        
+        <button data-kategori="Servis" data-besar="img/04.jpg" data-judul="Pengecekan mesin mobil" aria-label="Perbesar: Pengecekan mesin mobil">
+          <img src="img/t/04.jpg" alt="Pengecekan mesin mobil" width="390" height="520" loading="lazy">
+          <em>Pengecekan mesin mobil</em>
+        </button>
+        
+        <button data-kategori="Fasilitas" data-besar="img/05.jpg" data-judul="Lift hidrolik dua tiang" aria-label="Perbesar: Lift hidrolik dua tiang">
+          <img src="img/t/05.jpg" alt="Lift hidrolik dua tiang" width="390" height="520" loading="lazy">
+          <em>Lift hidrolik dua tiang</em>
+        </button>
+        
+        <button data-kategori="Fasilitas" data-besar="img/06.jpg" data-judul="Papan nama Bengkel Perwakilan Astra" aria-label="Perbesar: Papan nama Bengkel Perwakilan Astra">
+          <img src="img/t/06.jpg" alt="Papan nama Bengkel Perwakilan Astra" width="520" height="390" loading="lazy">
+          <em>Papan nama Bengkel Perwakilan Astra</em>
+        </button>
+        
+        <button data-kategori="Servis" data-besar="img/07.jpg" data-judul="Overhaul mesin truk" aria-label="Perbesar: Overhaul mesin truk">
+          <img src="img/t/07.jpg" alt="Overhaul mesin truk" width="390" height="520" loading="lazy">
+          <em>Overhaul mesin truk</em>
+        </button>
+        
+        <button data-kategori="Servis" data-besar="img/08.jpg" data-judul="Tim teknisi mengerjakan mesin truk" aria-label="Perbesar: Tim teknisi mengerjakan mesin truk">
+          <img src="img/t/08.jpg" alt="Tim teknisi mengerjakan mesin truk" width="390" height="520" loading="lazy">
+          <em>Tim teknisi mengerjakan mesin truk</em>
+        </button>
+        
+        <button data-kategori="Peralatan" data-besar="img/09.jpg" data-judul="Mesin pengisi nitrogen (N2)" aria-label="Perbesar: Mesin pengisi nitrogen (N2)">
+          <img src="img/t/09.jpg" alt="Mesin pengisi nitrogen (N2)" width="390" height="520" loading="lazy">
+          <em>Mesin pengisi nitrogen (N2)</em>
+        </button>
+        
+        <button data-kategori="Peralatan" data-besar="img/10.jpg" data-judul="Unit nitrogen untuk ban" aria-label="Perbesar: Unit nitrogen untuk ban">
+          <img src="img/t/10.jpg" alt="Unit nitrogen untuk ban" width="390" height="520" loading="lazy">
+          <em>Unit nitrogen untuk ban</em>
+        </button>
+        
+        <button data-kategori="Fasilitas" data-besar="img/11.jpg" data-judul="Bay servis dengan lubang inspeksi" aria-label="Perbesar: Bay servis dengan lubang inspeksi">
+          <img src="img/t/11.jpg" alt="Bay servis dengan lubang inspeksi" width="390" height="520" loading="lazy">
+          <em>Bay servis dengan lubang inspeksi</em>
+        </button>
+        
+        <button data-kategori="Peralatan" data-besar="img/12.jpg" data-judul="Mesin balancing roda" aria-label="Perbesar: Mesin balancing roda">
+          <img src="img/t/12.jpg" alt="Mesin balancing roda" width="390" height="520" loading="lazy">
+          <em>Mesin balancing roda</em>
+        </button>
+        
+        <button data-kategori="Peralatan" data-besar="img/13.jpg" data-judul="Mesin pemasang ban" aria-label="Perbesar: Mesin pemasang ban">
+          <img src="img/t/13.jpg" alt="Mesin pemasang ban" width="390" height="520" loading="lazy">
+          <em>Mesin pemasang ban</em>
+        </button>
+        
+        <button data-kategori="Fasilitas" data-besar="img/14.jpg" data-judul="Bengkel tampak depan" aria-label="Perbesar: Bengkel tampak depan">
+          <img src="img/t/14.jpg" alt="Bengkel tampak depan" width="390" height="520" loading="lazy">
+          <em>Bengkel tampak depan</em>
+        </button>
+        
+        <button data-kategori="Servis" data-besar="img/15.jpg" data-judul="Servis roda dan kaki-kaki" aria-label="Perbesar: Servis roda dan kaki-kaki">
+          <img src="img/t/15.jpg" alt="Servis roda dan kaki-kaki" width="390" height="520" loading="lazy">
+          <em>Servis roda dan kaki-kaki</em>
+        </button>
+        
+        <button data-kategori="Servis" data-besar="img/16.jpg" data-judul="Pemeriksaan roda dan rem" aria-label="Perbesar: Pemeriksaan roda dan rem">
+          <img src="img/t/16.jpg" alt="Pemeriksaan roda dan rem" width="390" height="520" loading="lazy">
+          <em>Pemeriksaan roda dan rem</em>
+        </button>
+        
+        <button data-kategori="Fasilitas" data-besar="img/17.jpg" data-judul="Servis kendaraan di atas lift" aria-label="Perbesar: Servis kendaraan di atas lift">
+          <img src="img/t/17.jpg" alt="Servis kendaraan di atas lift" width="390" height="520" loading="lazy">
+          <em>Servis kendaraan di atas lift</em>
+        </button>
+        
+        <button data-kategori="Servis" data-besar="img/18.jpg" data-judul="Servis mesin truk" aria-label="Perbesar: Servis mesin truk">
+          <img src="img/t/18.jpg" alt="Servis mesin truk" width="390" height="520" loading="lazy">
+          <em>Servis mesin truk</em>
+        </button>
+        
+        <button data-kategori="Fasilitas" data-besar="img/19.jpg" data-judul="Area servis kendaraan besar" aria-label="Perbesar: Area servis kendaraan besar">
+          <img src="img/t/19.jpg" alt="Area servis kendaraan besar" width="390" height="520" loading="lazy">
+          <em>Area servis kendaraan besar</em>
+        </button>
+        
+        <button data-kategori="Fasilitas" data-besar="img/20.jpg" data-judul="Papan layanan las, ketok, dan cat" aria-label="Perbesar: Papan layanan las, ketok, dan cat">
+          <img src="img/t/20.jpg" alt="Papan layanan las, ketok, dan cat" width="520" height="390" loading="lazy">
+          <em>Papan layanan las, ketok, dan cat</em>
+        </button>
+        
+        <button data-kategori="Fasilitas" data-besar="img/21.jpg" data-judul="Ruang tunggu pelanggan" aria-label="Perbesar: Ruang tunggu pelanggan">
+          <img src="img/t/21.jpg" alt="Ruang tunggu pelanggan" width="390" height="520" loading="lazy">
+          <em>Ruang tunggu pelanggan</em>
+        </button>
+        
+        <button data-kategori="Fasilitas" data-besar="img/22.jpg" data-judul="Area depan bengkel dan ruang tunggu" aria-label="Perbesar: Area depan bengkel dan ruang tunggu">
+          <img src="img/t/22.jpg" alt="Area depan bengkel dan ruang tunggu" width="390" height="520" loading="lazy">
+          <em>Area depan bengkel dan ruang tunggu</em>
+        </button>
+        
+        <button data-kategori="Servis" data-besar="img/23.jpg" data-judul="Pengerjaan roda kendaraan" aria-label="Perbesar: Pengerjaan roda kendaraan">
+          <img src="img/t/23.jpg" alt="Pengerjaan roda kendaraan" width="520" height="390" loading="lazy">
+          <em>Pengerjaan roda kendaraan</em>
+        </button>
+        
+        <button data-kategori="Fasilitas" data-besar="img/24.jpg" data-judul="Papan layanan Bengkel Perwakilan Astra" aria-label="Perbesar: Papan layanan Bengkel Perwakilan Astra">
+          <img src="img/t/24.jpg" alt="Papan layanan Bengkel Perwakilan Astra" width="520" height="390" loading="lazy">
+          <em>Papan layanan Bengkel Perwakilan Astra</em>
+        </button>
+        
+        <button data-kategori="Fasilitas" data-besar="img/25.jpg" data-judul="Ruang tunggu dalam" aria-label="Perbesar: Ruang tunggu dalam">
+          <img src="img/t/25.jpg" alt="Ruang tunggu dalam" width="390" height="520" loading="lazy">
+          <em>Ruang tunggu dalam</em>
+        </button>
+        
+        <button data-kategori="Servis" data-besar="img/26.jpg" data-judul="Servis kolong mobil di atas lift" aria-label="Perbesar: Servis kolong mobil di atas lift">
+          <img src="img/t/26.jpg" alt="Servis kolong mobil di atas lift" width="390" height="520" loading="lazy">
+          <em>Servis kolong mobil di atas lift</em>
+        </button>
+        
+        <button data-kategori="Servis" data-besar="img/27.jpg" data-judul="Pemeriksaan kolong mobil" aria-label="Perbesar: Pemeriksaan kolong mobil">
+          <img src="img/t/27.jpg" alt="Pemeriksaan kolong mobil" width="390" height="520" loading="lazy">
+          <em>Pemeriksaan kolong mobil</em>
+        </button>
+        
+        <button data-kategori="Peralatan" data-besar="img/28.jpg" data-judul="Dongkrak transmisi" aria-label="Perbesar: Dongkrak transmisi">
+          <img src="img/t/28.jpg" alt="Dongkrak transmisi" width="390" height="520" loading="lazy">
+          <em>Dongkrak transmisi</em>
+        </button>
+        
+        <button data-kategori="Servis" data-besar="img/29.jpg" data-judul="Teknisi memeriksa kolong mobil" aria-label="Perbesar: Teknisi memeriksa kolong mobil">
+          <img src="img/t/29.jpg" alt="Teknisi memeriksa kolong mobil" width="390" height="520" loading="lazy">
+          <em>Teknisi memeriksa kolong mobil</em>
+        </button>
+        
+        <button data-kategori="Suku Cadang &amp; Oli" data-besar="img/30.jpg" data-judul="Rak oli Castrol dan pelumas" aria-label="Perbesar: Rak oli Castrol dan pelumas">
+          <img src="img/t/30.jpg" alt="Rak oli Castrol dan pelumas" width="390" height="520" loading="lazy">
+          <em>Rak oli Castrol dan pelumas</em>
+        </button>
+        
+        <button data-kategori="Suku Cadang &amp; Oli" data-besar="img/31.jpg" data-judul="Rak oli mesin" aria-label="Perbesar: Rak oli mesin">
+          <img src="img/t/31.jpg" alt="Rak oli mesin" width="390" height="520" loading="lazy">
+          <em>Rak oli mesin</em>
+        </button>
+        
+        <button data-kategori="Suku Cadang &amp; Oli" data-besar="img/32.jpg" data-judul="Oli dan cairan perawatan" aria-label="Perbesar: Oli dan cairan perawatan">
+          <img src="img/t/32.jpg" alt="Oli dan cairan perawatan" width="390" height="520" loading="lazy">
+          <em>Oli dan cairan perawatan</em>
+        </button>
+        
+        <button data-kategori="Suku Cadang &amp; Oli" data-besar="img/33.jpg" data-judul="Beragam oli mesin" aria-label="Perbesar: Beragam oli mesin">
+          <img src="img/t/33.jpg" alt="Beragam oli mesin" width="390" height="520" loading="lazy">
+          <em>Beragam oli mesin</em>
+        </button>
+        
+        <button data-kategori="Suku Cadang &amp; Oli" data-besar="img/34.jpg" data-judul="Rak suku cadang" aria-label="Perbesar: Rak suku cadang">
+          <img src="img/t/34.jpg" alt="Rak suku cadang" width="520" height="390" loading="lazy">
+          <em>Rak suku cadang</em>
+        </button>
+        
+        <button data-kategori="Suku Cadang &amp; Oli" data-besar="img/35.jpg" data-judul="Suku cadang dan sabuk" aria-label="Perbesar: Suku cadang dan sabuk">
+          <img src="img/t/35.jpg" alt="Suku cadang dan sabuk" width="390" height="520" loading="lazy">
+          <em>Suku cadang dan sabuk</em>
+        </button>
+        
+        <button data-kategori="Fasilitas" data-besar="img/36.jpg" data-judul="Area bengkel tampak luar" aria-label="Perbesar: Area bengkel tampak luar">
+          <img src="img/t/36.jpg" alt="Area bengkel tampak luar" width="390" height="520" loading="lazy">
+          <em>Area bengkel tampak luar</em>
+        </button>
+        
+        <button data-kategori="Fasilitas" data-besar="img/37.jpg" data-judul="Ramp inspeksi kendaraan" aria-label="Perbesar: Ramp inspeksi kendaraan">
+          <img src="img/t/37.jpg" alt="Ramp inspeksi kendaraan" width="390" height="520" loading="lazy">
+          <em>Ramp inspeksi kendaraan</em>
+        </button>
+        
+        <button data-kategori="Servis" data-besar="img/38.jpg" data-judul="Kendaraan pelanggan" aria-label="Perbesar: Kendaraan pelanggan">
+          <img src="img/t/38.jpg" alt="Kendaraan pelanggan" width="390" height="520" loading="lazy">
+          <em>Kendaraan pelanggan</em>
+        </button>
+      </div>
+    </div>
+
+    <dialog id="popup-foto" class="lebar">
+      <button class="tutup" id="tutup-foto" aria-label="Tutup">×</button>
+      <img class="zoom-foto" id="foto-besar" src="" alt="">
+      <div class="zoom-kontrol">
+        <button class="tombol tombol-garis" id="foto-sebelumnya" aria-label="Foto sebelumnya">‹</button>
+        <b style="text-align:center"><span id="judul-foto"></span> <span class="pudar" id="urutan-foto"></span></b>
+        <button class="tombol tombol-garis" id="foto-berikutnya" aria-label="Foto berikutnya">›</button>
+      </div>
+    </dialog>
+  </main>
+
+    <footer class="footer">&copy; <a href="https://www.instagram.com/k.munthe9?dmpr=dm9hbzgyczBjZXcy">Kefin M.F Munthe </a>& <a href="https://www.instagram.com/jjee.pzn?fqnt=MjJ0MHdweG9hMnF0">Jelita Situmeang 2026. </a> IAKN TARUTUNG.</footer>
+
+  <div id="notifikasi" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TOYOTA BAKKARA — Katalog</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    var tema = localStorage.getItem('tema');
+    if (!tema) tema = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = tema;
+  </script>
+</head>
+
+<body>
+
+  <a class="lewati" href="#konten">Lewati ke konten</a>
+
+  <header class="header">
+    
+    <a class="logo" href="index.html"><span>TB</span>Toyota Bakkara</a>
+
+    <nav class="menu" id="menu" aria-label="Menu utama">
+        <a href="index.html">Beranda</a>
+       <a href="katalog.html"  class="aktif" aria-current="page">Katalog</a>
+       <a href="detail.html?id=1">Detail</a>
+      <a href="interaktif.html">Fitur Interaktif</a>  
+      <a href="galeri.html">Galeri</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="kontak.html">Kontak dan Tim</a>
+    </nav>
+
+    <input class="pencarian" id="cari" type="search" placeholder="Cari layanan atau suku cadang…" aria-label="Cari layanan">
+
+    <button class="tombol-ikon" id="tombol-tema" aria-label="Ganti mode gelap/terang" title="Mode gelap/terang">
+      <svg class="ikon-bulan" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="ikon-matahari" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>
+    </button>
+
+    <a class="tombol-ikon" href="profil.html" aria-label="Profil">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4.5"/><path d="M3 21c0-5 4-8 9-8s9 3 9 8z"/></svg>
+    </a>
+
+    <button class="tombol-ikon tombol-menu" id="tombol-menu" aria-label="Menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="konten" tabindex="-1">
+    <div class="container kolom kolom-sidebar">
+
+      <div>
+        <h2>Kategori</h2>
+        <div class="menu-samping" id="tombol-kategori">
+          <button class="aktif" data-kategori="Semua">Semua</button>
+          <button data-kategori="Servis">Servis</button>
+          <button data-kategori="Suku Cadang">Suku Cadang</button>
+          <button data-kategori="Oli &amp; Pelumas">Oli &amp; Pelumas</button>
+        </div>
+      </div>
+
+      <div>
+        <h2>Katalog Layanan</h2>
+        <p class="pudar" id="info-hasil" hidden></p>
+
+        <div class="grid" id="daftar-katalog">
+          
+          <div class="kartu kartu-produk" data-kategori="Servis" data-nama="Servis Ringan Perawatan dasar mobil">
+            <div class="foto"><img src="img/t/03.jpg" alt="Pemeriksaan kompartemen mesin" width="390" height="520" loading="lazy"></div>
+            <b>Servis Ringan</b>
+            <div class="harga">Rp 150.000</div>
+            <div class="pudar">Perawatan dasar mobil</div>
+            <a class="tombol tombol-gelap tombol-penuh" href="detail.html?id=1">Lihat Detail</a>
+          </div>
+          
+          <div class="kartu kartu-produk" data-kategori="Servis" data-nama="Servis Besar Perawatan lengkap">
+            <div class="foto"><img src="img/t/08.jpg" alt="Tim teknisi mengerjakan mesin truk" width="390" height="520" loading="lazy"></div>
+            <b>Servis Besar</b>
+            <div class="harga">Rp 350.000</div>
+            <div class="pudar">Perawatan lengkap</div>
+            <a class="tombol tombol-gelap tombol-penuh" href="detail.html?id=2">Lihat Detail</a>
+          </div>
+          
+          <div class="kartu kartu-produk" data-kategori="Servis" data-nama="Ganti Oli Ganti oli mesin">
+            <div class="foto"><img src="img/t/15.jpg" alt="Servis roda dan kaki-kaki" width="390" height="520" loading="lazy"></div>
+            <b>Ganti Oli</b>
+            <div class="harga">Rp 100.000</div>
+            <div class="pudar">Ganti oli mesin</div>
+            <a class="tombol tombol-gelap tombol-penuh" href="detail.html?id=3">Lihat Detail</a>
+          </div>
+          
+          <div class="kartu kartu-produk" data-kategori="Servis" data-nama="Ganti Ban Ban berkualitas">
+            <div class="foto"><img src="img/t/13.jpg" alt="Mesin pemasang ban" width="390" height="520" loading="lazy"></div>
+            <b>Ganti Ban</b>
+            <div class="harga">Rp 200.000</div>
+            <div class="pudar">Ban berkualitas</div>
+            <a class="tombol tombol-gelap tombol-penuh" href="detail.html?id=4">Lihat Detail</a>
+          </div>
+          
+          <div class="kartu kartu-produk" data-kategori="Suku Cadang" data-nama="Filter Udara Suku cadang filter">
+            <div class="foto"><img src="img/t/35.jpg" alt="Suku cadang dan sabuk" width="390" height="520" loading="lazy"></div>
+            <b>Filter Udara</b>
+            <div class="harga">Rp 85.000</div>
+            <div class="pudar">Suku cadang filter</div>
+            <a class="tombol tombol-gelap tombol-penuh" href="detail.html?id=5">Lihat Detail</a>
+          </div>
+          
+          <div class="kartu kartu-produk" data-kategori="Suku Cadang" data-nama="Kampas Rem Suku cadang rem">
+            <div class="foto"><img src="img/t/34.jpg" alt="Rak suku cadang" width="520" height="390" loading="lazy"></div>
+            <b>Kampas Rem</b>
+            <div class="harga">Rp 275.000</div>
+            <div class="pudar">Suku cadang rem</div>
+            <a class="tombol tombol-gelap tombol-penuh" href="detail.html?id=6">Lihat Detail</a>
+          </div>
+          
+          <div class="kartu kartu-produk" data-kategori="Oli &amp; Pelumas" data-nama="Oli Castrol Magnatec Oli mesin Castrol">
+            <div class="foto"><img src="img/t/30.jpg" alt="Rak oli Castrol dan pelumas" width="390" height="520" loading="lazy"></div>
+            <b>Oli Castrol Magnatec</b>
+            <div class="harga">Rp 380.000</div>
+            <div class="pudar">Oli mesin Castrol</div>
+            <a class="tombol tombol-gelap tombol-penuh" href="detail.html?id=7">Lihat Detail</a>
+          </div>
+          
+          <div class="kartu kartu-produk" data-kategori="Oli &amp; Pelumas" data-nama="Oli Mesin Pilihan Pelumas mesin">
+            <div class="foto"><img src="img/t/32.jpg" alt="Oli dan cairan perawatan" width="390" height="520" loading="lazy"></div>
+            <b>Oli Mesin Pilihan</b>
+            <div class="harga">Rp 250.000</div>
+            <div class="pudar">Pelumas mesin</div>
+            <a class="tombol tombol-gelap tombol-penuh" href="detail.html?id=8">Lihat Detail</a>
+          </div>
+        </div>
+
+        <div class="kosong" id="katalog-kosong" hidden>Tidak ada layanan yang cocok. Coba kata kunci lain.</div>
+      </div>
+    </div>
+  </main>
+
+    <footer class="footer">&copy; <a href="https://www.instagram.com/k.munthe9?dmpr=dm9hbzgyczBjZXcy">Kefin M.F Munthe </a>& <a href="https://www.instagram.com/jjee.pzn?fqnt=MjJ0MHdweG9hMnF0">Jelita Situmeang 2026. </a> IAKN TARUTUNG.</footer>
+
+  <div id="notifikasi" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

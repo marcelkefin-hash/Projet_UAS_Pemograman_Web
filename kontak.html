@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TOYOTA BAKKARA — Kontak dan Tim</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    var tema = localStorage.getItem('tema');
+    if (!tema) tema = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = tema;
+  </script>
+</head>
+
+<body>
+
+  <a class="lewati" href="#konten">Lewati ke konten</a>
+
+  <header class="header">
+    
+    <a class="logo" href="index.html"><span>TB</span>Toyota Bakkara</a>
+
+    <nav class="menu" id="menu" aria-label="Menu utama">
+      <a href="index.html" >Beranda</a>
+       <a href="katalog.html">Katalog</a>
+       <a href="detail.html?id=1">Detail</a>
+      <a href="interaktif.html">Fitur Interaktif</a>  
+      <a href="galeri.html">Galeri</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="kontak.html"  class="aktif" aria-current="page">Kontak dan Tim</a>
+    </nav>
+
+    <input class="pencarian" id="cari" type="search" placeholder="Cari layanan atau suku cadang…" aria-label="Cari layanan">
+
+    <button class="tombol-ikon" id="tombol-tema" aria-label="Ganti mode gelap/terang" title="Mode gelap/terang">
+      <svg class="ikon-bulan" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="ikon-matahari" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>
+    </button>
+
+    <a class="tombol-ikon" href="profil.html" aria-label="Profil">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4.5"/><path d="M3 21c0-5 4-8 9-8s9 3 9 8z"/></svg>
+    </a>
+
+    <button class="tombol-ikon tombol-menu" id="tombol-menu" aria-label="Menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="konten" tabindex="-1">
+    <div class="container" id="halaman-kontak">
+      <div class="judul-halaman">
+        <h1>Kontak dan Tim</h1>
+        <p>Hubungi kami atau kenali tim di balik AutoCare.</p>
+      </div>
+
+      <div class="kolom kolom-kontak">
+
+        <div>
+          <div class="kartu kotak-kontak">
+            <h2>Hubungi Kami</h2>
+          <div class="info">
+            <div class="label">WhatsApp</div>
+            <b>0822 7505 8366 / 0822 9421 4957</b>
+          </div>
+          <div class="info">
+            <div class="label">Email</div>
+            <b>cs@autocare.id</b>
+          </div>
+          <div class="info">
+            <div class="label">Alamat</div>
+            <b><a href="https://www.google.com/maps/place/2XP5%2BHFX,+Hutauruk,+Kec.+Sipoholon,+Kabupaten+Tapanuli+Utara,+Sumatera+Utara/@2.036122,98.9588778,17z/data=!4m5!3m4!1s0x302e6dcc825ad659:0x61fa96417bcbf379!8m2!3d2.0364875!4d98.9587344?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D">Jl. Garu Mangaloksa, Hutauruk, Tarutung</a></b>
+          </div>
+          <div class="info">
+            <div class="label">Jam operasional</div>
+            <b>07:30 - 17:30</b>
+          </div>
+            <button class="tombol tombol-penuh" id="buka-chat">Live Chat</button>
+            <a class="tombol tombol-penuh tombol-putih" href="https://wa.me/6282275058366" target="_blank" rel="noopener">Chat via WhatsApp</a>
+          </div>
+
+          <div class="kartu faq">
+            <b style="font-size:18px">Pertanyaan yang Sering Diajukan</b>
+          <details>
+            <summary>Bagaimana cara melihat katalog layanan?</summary>
+            <p>Buka menu Katalog, pilih kategori, lalu tekan Lihat Detail pada layanan yang Anda minati.</p>
+          </details>
+          <details>
+            <summary>Apakah ada garansi servis?</summary>
+            <p>Setiap layanan disertai garansi servis. Tanyakan syarat lengkapnya ke tim kami lewat Live Chat.</p>
+          </details>
+          <details>
+            <summary>Berapa lama proses perbaikan?</summary>
+            <p>Durasi bergantung pada jenis layanan. Anda bisa memantaunya di Fitur Interaktif &gt; Lacak Pengerjaan.</p>
+          </details>
+          </div>
+        </div>
+
+        <div>
+          <div class="kolom" style="margin-bottom:20px">
+            <div class="foto foto-tinggi"><img src="img/t/24.jpg" alt="Papan layanan Bengkel Perwakilan Astra" width="520" height="390" loading="lazy"></div>
+            <div class="foto foto-tinggi"><img src="img/t/14.jpg" alt="Bengkel tampak depan" width="390" height="520" loading="lazy"></div>
+          </div>
+
+          <form class="kartu" id="form-kontak" novalidate>
+            <h2 style="font-size:20px">Kirim Pesan</h2>
+            <label class="isian">Nama <input name="nama" placeholder="Nama Anda"></label>
+            <label class="isian">Email <input name="email" type="email" placeholder="nama@email.com"></label>
+            <label class="isian">Pesan <textarea name="pesan" rows="5" placeholder="Tulis pesan Anda"></textarea></label>
+            <button class="tombol">Kirim</button>
+          </form>
+        </div>
+      </div>
+
+      <h2>Tim Kami</h2>
+      <div class="grid">
+        <div class="kartu kartu-produk">
+          <div class="foto foto-tinggi foto-tim"><img src="img/t/01.jpg" alt="Teknisi di depan unit servis" width="390" height="520" loading="lazy"></div>
+          <b>[...........]</b>
+          <div class="pudar">Teknisi</div>
+        </div>
+        <div class="kartu kartu-produk">
+          <div class="foto foto-tinggi foto-tim"><img src="img/t/15.jpg" alt="Servis roda dan kaki-kaki" width="390" height="520" loading="lazy"></div>
+          <b>[............]</b>
+          <div class="pudar">Teknisi</div>
+        </div>
+        <div class="kartu kartu-produk">
+          <div class="foto foto-tinggi foto-tim"><img src="img/t/07.jpg" alt="Overhaul mesin truk" width="390" height="520" loading="lazy"></div>
+          <b>[............]</b>
+          <div class="pudar">Teknisi</div>
+        </div>
+        <div class="kartu kartu-produk">
+          <div class="foto foto-tinggi foto-tim"><img src="img/t/29.jpg" alt="Teknisi memeriksa kolong mobil" width="390" height="520" loading="lazy"></div>
+          <b>[............]</b>
+          <div class="pudar">Teknisi</div>
+        </div>
+      </div>
+    </div>
+
+    <dialog id="popup-chat">
+      <button class="tutup" id="tutup-chat" aria-label="Tutup">×</button>
+      <h2 style="font-size:20px">Live Chat</h2>
+      <div class="chat" id="kotak-chat">
+        <p>Halo! Ada yang bisa kami bantu?</p>
+      </div>
+      <form class="form-chat" id="form-chat">
+        <input id="isi-chat" placeholder="Tulis pesan…" aria-label="Pesan" autocomplete="off">
+        <button class="tombol">Kirim</button>
+      </form>
+    </dialog>
+  </main>
+
+    <footer class="footer">&copy; <a href="https://www.instagram.com/k.munthe9?dmpr=dm9hbzgyczBjZXcy">Kefin M.F Munthe </a>& <a href="https://www.instagram.com/jjee.pzn?fqnt=MjJ0MHdweG9hMnF0">Jelita Situmeang 2026. </a> IAKN TARUTUNG.</footer>
+
+  <div id="notifikasi" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

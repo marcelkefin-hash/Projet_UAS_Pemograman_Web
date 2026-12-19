@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TOYOTA BAKKARA — Fitur Interaktif</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    var tema = localStorage.getItem('tema');
+    if (!tema) tema = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = tema;
+  </script>
+</head>
+
+<body>
+
+  <a class="lewati" href="#konten">Lewati ke konten</a>
+
+  <header class="header">
+    
+    <a class="logo" href="index.html"><span>TB</span>Toyota Bakkara</a>
+
+    <nav class="menu" id="menu" aria-label="Menu utama">
+       <a href="index.html">Beranda</a>
+       <a href="katalog.html">Katalog</a>
+       <a href="detail.html?id=1">Detail</a>
+      <a href="interaktif.html"  class="aktif" aria-current="page">Fitur Interaktif</a>  
+      <a href="galeri.html">Galeri</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="kontak.html">Kontak dan Tim</a>
+    </nav>
+
+    <input class="pencarian" id="cari" type="search" placeholder="Cari layanan atau suku cadang…" aria-label="Cari layanan">
+
+    <button class="tombol-ikon" id="tombol-tema" aria-label="Ganti mode gelap/terang" title="Mode gelap/terang">
+      <svg class="ikon-bulan" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="ikon-matahari" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>
+    </button>
+
+    <a class="tombol-ikon" href="profil.html" aria-label="Profil">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4.5"/><path d="M3 21c0-5 4-8 9-8s9 3 9 8z"/></svg>
+    </a>
+
+    <button class="tombol-ikon tombol-menu" id="tombol-menu" aria-label="Menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="konten" tabindex="-1">
+
+    <div class="container" id="halaman-interaktif">
+      <div class="judul-halaman">
+        <h1>Fitur Interaktif</h1>
+        <p>Hitung estimasi perbaikan, jadwalkan servis, dan pantau pengerjaan kendaraan Anda.</p>
+      </div>
+
+      <section class="banner-toyota">
+        <div class="banner-teks">
+          <span class="label-banner">KALKULATOR ESTIMASI</span>
+          <h2>Estimasi Perbaikan<br>Toyota Anda</h2>
+          <p>Pilih model, centang perbaikan yang dibutuhkan, dan lihat perkiraan biaya serta lama pengerjaan secara langsung.</p>
+          <div class="banner-chip"><span>Harga transparan</span><span>Teknisi berpengalaman</span><span>Promo servis 20%</span></div>
+        </div>
+        <div class="banner-mobil"><img class="foto-mobil-besar" src="img/mobil toyota/fortuner.jpg" alt="Toyota Fortuner"><img class="segel-auto2000" src="img/penghargaan-auto2000.svg" alt="Penghargaan Auto2000" width="200" height="200"></div>
+      </section>
+
+      <div class="kolom kolom-estimasi" id="estimasi">
+        <div class="langkah-estimasi">
+
+          <div class="kartu">
+            <h2 class="judul-langkah"><span class="nomor-langkah">1</span>Pilih Model Toyota</h2>
+            <div class="pilih-model" id="pilih-model">
+            <label class="model-kartu">
+              <input type="radio" name="model" value="agya" data-faktor="0.9" data-nama="Toyota Agya">
+              <span class="model-gambar"><img src="img/mobil toyota/agya.jpg" alt="" loading="lazy"></span>
+              <b>Agya</b>
+              <span class="pudar">City Car</span>
+            </label>
+            <label class="model-kartu">
+              <input type="radio" name="model" value="raize" data-faktor="0.95" data-nama="Toyota Raize">
+              <span class="model-gambar"><img src="img/mobil toyota/raize.jpg" alt="" loading="lazy"></span>
+              <b>Raize</b>
+              <span class="pudar">Compact SUV</span>
+            </label>
+            <label class="model-kartu">
+              <input type="radio" name="model" value="avanza" data-faktor="1.0" data-nama="Toyota Avanza" checked>
+              <span class="model-gambar"><img src="img/mobil toyota/avanza.jpg" alt="" loading="lazy"></span>
+              <b>Avanza</b>
+              <span class="pudar">MPV</span>
+            </label>
+            <label class="model-kartu">
+              <input type="radio" name="model" value="rush" data-faktor="1.05" data-nama="Toyota Rush">
+              <span class="model-gambar"><img src="img/mobil toyota/rush.jpg" alt="" loading="lazy"></span>
+              <b>Rush</b>
+              <span class="pudar">SUV 7 Seater</span>
+            </label>
+            <label class="model-kartu">
+              <input type="radio" name="model" value="innova" data-faktor="1.15" data-nama="Toyota Innova Zenix">
+              <span class="model-gambar"><img src="img/mobil toyota/innova.jpg" alt="" loading="lazy"></span>
+              <b>Innova Zenix</b>
+              <span class="pudar">MPV Premium</span>
+            </label>
+            <label class="model-kartu">
+              <input type="radio" name="model" value="fortuner" data-faktor="1.3" data-nama="Toyota Fortuner">
+              <span class="model-gambar"><img src="img/mobil toyota/fortuner.jpg" alt="" loading="lazy"></span>
+              <b>Fortuner</b>
+              <span class="pudar">SUV Besar</span>
+            </label>
+            </div>
+          </div>
+
+          <div class="kartu">
+            <h2 class="judul-langkah"><span class="nomor-langkah">2</span>Pilih Perbaikan</h2>
+            <div id="daftar-estimasi">
+            <label class="pilihan-estimasi">
+              <span><input type="checkbox" value="1" data-nama="Servis Ringan" data-harga="150000" data-jam="1.5" data-kategori="Servis" checked><img src="img/t/03.jpg" alt="" width="40" height="40" loading="lazy"><span class="info-pilihan"><b>Servis Ringan</b><span class="pudar">Perawatan dasar</span></span></span>
+              <b>Rp 150.000</b>
+            </label>
+            <label class="pilihan-estimasi">
+              <span><input type="checkbox" value="2" data-nama="Servis Besar" data-harga="350000" data-jam="4" data-kategori="Servis"><img src="img/t/08.jpg" alt="" width="40" height="40" loading="lazy"><span class="info-pilihan"><b>Servis Besar</b><span class="pudar">Perawatan lengkap</span></span></span>
+              <b>Rp 350.000</b>
+            </label>
+            <label class="pilihan-estimasi">
+              <span><input type="checkbox" value="3" data-nama="Ganti Oli" data-harga="100000" data-jam="0.5" data-kategori="Servis" checked><img src="img/t/15.jpg" alt="" width="40" height="40" loading="lazy"><span class="info-pilihan"><b>Ganti Oli</b><span class="pudar">Oli mesin & filter oli</span></span></span>
+              <b>Rp 100.000</b>
+            </label>
+            <label class="pilihan-estimasi">
+              <span><input type="checkbox" value="4" data-nama="Ganti Ban" data-harga="200000" data-jam="1" data-kategori="Servis"><img src="img/t/13.jpg" alt="" width="40" height="40" loading="lazy"><span class="info-pilihan"><b>Ganti Ban</b><span class="pudar">Pasang & lepas ban</span></span></span>
+              <b>Rp 200.000</b>
+            </label>
+            <label class="pilihan-estimasi">
+              <span><input type="checkbox" value="5" data-nama="Filter Udara" data-harga="85000" data-jam="0.5" data-kategori="Suku Cadang"><img src="img/t/35.jpg" alt="" width="40" height="40" loading="lazy"><span class="info-pilihan"><b>Filter Udara</b><span class="pudar">Penggantian filter</span></span></span>
+              <b>Rp 85.000</b>
+            </label>
+            <label class="pilihan-estimasi">
+              <span><input type="checkbox" value="6" data-nama="Kampas Rem" data-harga="275000" data-jam="1.5" data-kategori="Suku Cadang"><img src="img/t/34.jpg" alt="" width="40" height="40" loading="lazy"><span class="info-pilihan"><b>Kampas Rem</b><span class="pudar">Kampas rem depan/belakang</span></span></span>
+              <b>Rp 275.000</b>
+            </label>
+            <label class="pilihan-estimasi">
+              <span><input type="checkbox" value="7" data-nama="Spooring &amp; Balancing" data-harga="180000" data-jam="1.5" data-kategori="Servis"><img src="img/t/12.jpg" alt="" width="40" height="40" loading="lazy"><span class="info-pilihan"><b>Spooring &amp; Balancing</b><span class="pudar">Kemudi stabil, ban awet</span></span></span>
+              <b>Rp 180.000</b>
+            </label>
+            <label class="pilihan-estimasi">
+              <span><input type="checkbox" value="8" data-nama="Pengecekan Kaki-kaki" data-harga="120000" data-jam="1" data-kategori="Servis"><img src="img/t/26.jpg" alt="" width="40" height="40" loading="lazy"><span class="info-pilihan"><b>Pengecekan Kaki-kaki</b><span class="pudar">Shockbreaker & tie rod</span></span></span>
+              <b>Rp 120.000</b>
+            </label>
+            </div>
+          </div>
+
+          <div class="kartu">
+            <h2 class="judul-langkah"><span class="nomor-langkah">3</span>Kondisi Kendaraan</h2>
+            <div class="pilih-kondisi" id="pilih-kondisi">
+              <label class="kondisi-kartu">
+                <input type="radio" name="kondisi" value="ringan" data-faktor="1" data-nama="Ringan" checked>
+                <b>Ringan</b><span class="pudar">Perawatan rutin, tanpa keluhan</span>
+              </label>
+              <label class="kondisi-kartu">
+                <input type="radio" name="kondisi" value="sedang" data-faktor="1.25" data-nama="Sedang">
+                <b>Sedang</b><span class="pudar">Ada keluhan atau bunyi aneh</span>
+              </label>
+              <label class="kondisi-kartu">
+                <input type="radio" name="kondisi" value="berat" data-faktor="1.6" data-nama="Berat">
+                <b>Berat</b><span class="pudar">Kerusakan besar, butuh bongkar</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <aside class="kartu hasil-estimasi" aria-live="polite">
+          <div class="hasil-mobil"><img id="gambar-hasil" src="img/mobil toyota/avanza.jpg" alt=""></div>
+          <b class="hasil-model" id="nama-model">Toyota Avanza</b>
+          <div class="pudar" id="nama-kondisi">Kondisi: Ringan</div>
+
+          <div class="rincian-estimasi" id="rincian-estimasi"></div>
+
+          <div class="baris-total pudar"><span>Subtotal layanan</span><span id="nilai-subtotal">Rp 0</span></div>
+          <div class="baris-total pudar" id="baris-model"><span id="label-model">Penyesuaian model</span><span id="nilai-model"></span></div>
+          <div class="baris-total pudar" id="baris-kondisi"><span id="label-kondisi">Penyesuaian kondisi</span><span id="nilai-kondisi"></span></div>
+          <div class="baris-total pudar" id="baris-diskon"><span>Diskon promo 20%</span><span id="nilai-diskon"></span></div>
+
+          <label class="centang-promo"><input type="checkbox" id="pakai-promo"><span>Terapkan promo 20% (khusus layanan servis)</span></label>
+
+          <div class="total-estimasi">
+            <span>Total estimasi</span>
+            <b class="merah" id="total-estimasi">Rp 0</b>
+          </div>
+          <div class="pudar rentang" id="rentang-estimasi"></div>
+          <div class="pudar durasi" id="durasi-estimasi"></div>
+
+          <a class="tombol tombol-penuh" href="#jadwal" id="ke-jadwal">Jadwalkan Servis</a>
+          <button class="tombol tombol-garis tombol-penuh" id="reset-estimasi" type="button">Atur Ulang</button>
+          <p class="pudar catatan">Estimasi bersifat perkiraan. Biaya akhir ditentukan setelah pemeriksaan langsung oleh teknisi.</p>
+        </aside>
+      </div>
+
+      <div class="kolom kolom-lain">
+
+        <div class="kartu" id="jadwal">
+          <div class="foto foto-banner"><img src="img/t/25.jpg" alt="Ruang tunggu dalam" width="390" height="520" loading="lazy"></div>
+          <h2 style="font-size:20px">Jadwalkan Servis</h2>
+          <b style="font-size:13px" id="bulan-jadwal"></b>
+          <div class="pilih-hari" id="pilih-hari">
+            <button></button>
+            <button></button>
+            <button></button>
+            <button></button>
+            <button></button>
+          </div>
+          <b style="font-size:13px">Pilih jam</b>
+          <div class="pilih-jam" id="pilih-jam">
+            <button class="chip" data-jam="09:00">09:00</button>
+            <button class="chip" data-jam="10:00">10:00</button>
+            <button class="chip" data-jam="13:00">13:00</button>
+            <button class="chip" data-jam="15:00">15:00</button>
+          </div>
+          <button class="tombol tombol-gelap tombol-penuh" id="konfirmasi-jadwal">Konfirmasi Jadwal</button>
+          <p class="pudar" id="hasil-jadwal" hidden style="margin-bottom:0">Jadwal terkonfirmasi: <b id="teks-jadwal"></b><span id="ringkas-jadwal"></span></p>
+        </div>
+
+        <div class="kartu">
+          <div class="foto foto-banner"><img src="img/t/26.jpg" alt="Servis kolong mobil di atas lift" width="390" height="520" loading="lazy"></div>
+          <h2 style="font-size:20px">Lacak Pengerjaan</h2>
+          <ol class="langkah-lacak" id="langkah-lacak">
+            <li><i>1</i>Kendaraan diterima</li>
+            <li><i>2</i>Sedang dikerjakan</li>
+            <li><i>3</i>Pengecekan akhir</li>
+            <li><i>4</i>Selesai</li>
+          </ol>
+          <div class="pudar" style="margin-bottom:14px">Servis Ringan • 12 Des 2026</div>
+          <button class="tombol tombol-garis" id="tombol-lacak">Majukan status (demo)</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+    <footer class="footer">&copy; <a href="https://www.instagram.com/k.munthe9?dmpr=dm9hbzgyczBjZXcy">Kefin M.F Munthe </a>& <a href="https://www.instagram.com/jjee.pzn?fqnt=MjJ0MHdweG9hMnF0">Jelita Situmeang 2026. </a> IAKN TARUTUNG.</footer>
+
+  <div id="notifikasi" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
