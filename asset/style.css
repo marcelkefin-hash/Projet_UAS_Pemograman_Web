@@ -39,10 +39,19 @@ body {
   color: var(--teks);
 }
 
-a { color: inherit; }
-button, input, textarea { font: inherit; color: inherit; }
-h1, h2, h3 { margin: 0; }
-h2 { font-size: 26px; font-weight: 800; margin-bottom: 20px; }
+a { 
+  color: inherit; }
+
+  button, input, textarea {
+  font: inherit;
+  color: inherit; }
+
+  h1, h2, h3 { 
+    margin: 0; }
+
+h2 { font-size: 26px;
+   font-weight: 800;
+   margin-bottom: 20px; }
 
 :focus-visible { outline: 3px solid var(--merah); outline-offset: 2px; }
 
@@ -71,7 +80,8 @@ main { min-height: 70vh; outline: 0; }
 .logo { display: flex; align-items: center; gap: 10px; margin-right: auto; font-weight: 800; font-size: 20px; text-decoration: none; }
 .logo span {
   width: 34px; height: 34px; border-radius: 8px;
-  background: var(--merah); color: #fff; font-size: 14px;
+  background: var(--merah);
+  color: #fff; font-size: 14px;
   display: grid; place-items: center;
 }
 
